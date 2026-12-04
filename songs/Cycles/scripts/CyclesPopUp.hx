@@ -93,7 +93,8 @@ function popupGetSideBounds(wantOpponent:Bool):Dynamic {
     var count:Int = 0;
 
     for (line in strumLines.members) {
-        if (line == null || line.opponentSide != wantOpponent || line.members == null)
+        if (line == null || !line.exists || !line.visible || line.alpha <= 0 ||
+            line.opponentSide != wantOpponent || line.members == null)
             continue;
 
         for (strum in line.members) {
@@ -128,45 +129,8 @@ function popupGetAnchor():Dynamic {
     var centerY:Float = FlxG.height * 0.5;
 
     if (opponent != null && player != null) {
-        var horizontalGap:Float = 0;
-        var verticalGap:Float = 0;
-
-        if (opponent.right <= player.left)
-            horizontalGap = player.left - opponent.right;
-        else if (player.right <= opponent.left)
-            horizontalGap = opponent.left - player.right;
-
-        if (opponent.bottom <= player.top)
-            verticalGap = player.top - opponent.bottom;
-        else if (player.bottom <= opponent.top)
-            verticalGap = opponent.top - player.bottom;
-
-        if (horizontalGap > 0 && horizontalGap >= verticalGap) {
-            if (opponent.centerX <= player.centerX)
-                centerX = (opponent.right + player.left) * 0.5;
-            else
-                centerX = (player.right + opponent.left) * 0.5;
-
-            var overlapTop:Float = Math.max(opponent.top, player.top);
-            var overlapBottom:Float = Math.min(opponent.bottom, player.bottom);
-            centerY = overlapBottom >= overlapTop
-                ? (overlapTop + overlapBottom) * 0.5
-                : (opponent.centerY + player.centerY) * 0.5;
-        } else if (verticalGap > 0) {
-            if (opponent.centerY <= player.centerY)
-                centerY = (opponent.bottom + player.top) * 0.5;
-            else
-                centerY = (player.bottom + opponent.top) * 0.5;
-
-            var overlapLeft:Float = Math.max(opponent.left, player.left);
-            var overlapRight:Float = Math.min(opponent.right, player.right);
-            centerX = overlapRight >= overlapLeft
-                ? (overlapLeft + overlapRight) * 0.5
-                : (opponent.centerX + player.centerX) * 0.5;
-        } else {
-            centerX = (opponent.centerX + player.centerX) * 0.5;
-            centerY = (opponent.centerY + player.centerY) * 0.5;
-        }
+        centerX = (opponent.centerX + player.centerX) * 0.5;
+        centerY = (opponent.centerY + player.centerY) * 0.5;
     }
 
     return {
