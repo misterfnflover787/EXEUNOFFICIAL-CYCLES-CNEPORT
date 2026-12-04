@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Variant (0 = red, 1 = white)",
+			"type": "String",
+			"defValue": "0"
+		},
+		{
+			"name": "",
+			"type": "String",
+			"defValue": ""
+		}
+	]
+}

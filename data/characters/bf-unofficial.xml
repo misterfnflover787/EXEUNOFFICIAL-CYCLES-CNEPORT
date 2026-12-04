@@ -1,0 +1,31 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="bfUnofficial" scale="0.7" flipX="true" camx="450" camy="350" isPlayer="true" icon="bf-unofficial" color="#39CDF1" holdTime="6" applyStageMatrix="true">
+	<anim name="idle" anim="idle"/>
+	<anim name="singLEFT" anim="left" x="22.29" y="-20.86"/>
+	<anim name="singDOWN" anim="down" x="19.29" y="-48.43"/>
+	<anim name="singUP" anim="up" x="-22.57" y="53.57"/>
+	<anim name="singRIGHT" anim="right" x="-15.43" y="27.71"/>
+	<anim name="singLEFTmiss" anim="missleft" x="7.29" y="16.43"/>
+	<anim name="singDOWNmiss" anim="missdown" x="11.86" y="-11.71"/>
+	<anim name="singUPmiss" anim="missup" x="-20.29" y="64"/>
+	<anim name="singRIGHTmiss" anim="missright" x="-32.43" y="33.57"/>
+	<anim name="singLEFTmiss-loop" anim="missleft" x="7.29" y="16.43" loop="true" indices="10..13"/>
+	<anim name="singDOWNmiss-loop" anim="missdown" x="11.86" y="-11.71" loop="true" indices="10..13"/>
+	<anim name="singUPmiss-loop" anim="missup" x="-20.29" y="64" loop="true" indices="10..13"/>
+	<anim name="singRIGHTmiss-loop" anim="missright" x="-32.43" y="33.57" loop="true" indices="10..13"/>
+	<anim name="hey" anim="yeah" x="-5.71"/>
+	<anim name="idle-alt" anim="altidle"/>
+	<anim name="singLEFT-alt" anim="altleft" x="108.01" y="2.42"/>
+	<anim name="singDOWN-alt" anim="altdown" x="53.29" y="-22.29"/>
+	<anim name="singUP-alt" anim="altup" x="34.86" y="40.57"/>
+	<anim name="singRIGHT-alt" anim="altright" x="-12.14" y="30.71"/>
+	<anim name="singLEFTmiss-alt" anim="altmissleft" x="94.43" y="51.14"/>
+	<anim name="singDOWNmiss-alt" anim="altmissdown" x="35.29" y="-5.57"/>
+	<anim name="singUPmiss-alt" anim="altmissup" x="42.57" y="1.86"/>
+	<anim name="singRIGHTmiss-alt" anim="altmissright" x="6.14" y="27.71"/>
+	<anim name="singLEFTmiss-alt-loop" anim="altmissleft" x="94.43" y="51.14" loop="true" indices="10..13"/>
+	<anim name="singDOWNmiss-alt-loop" anim="altmissdown" x="35.29" y="-5.57" loop="true" indices="10..13"/>
+	<anim name="singUPmiss-alt-loop" anim="altmissup" x="42.57" y="1.86" loop="true" indices="10..13"/>
+	<anim name="singRIGHTmiss-alt-loop" anim="altmissright" x="6.14" y="27.71" loop="true" indices="10..13"/>
+	<anim name="yeah" anim="altyeah" x="38.57" y="-18.57"/>
+</character>

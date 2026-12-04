@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Property",
+			"type": "String",
+			"defValue": ""
+		},
+		{
+			"name": "Value",
+			"type": "String",
+			"defValue": ""
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "X, Y",
+			"type": "String",
+			"defValue": "0, 0"
+		},
+		{
+			"name": "Time(s), Ease",
+			"type": "String",
+			"defValue": "1, linear"
+		}
+	]
+}

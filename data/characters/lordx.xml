@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character x="-10" y="90" sprite="cycleslordx" scale="0.9" camx="500" camy="50" icon="lord-x" color="#3C3C58" holdTime="9.4" applyStageMatrix="true">
+	<anim name="idle" anim="idle" x="-2.22" y="98.89" loop="true"/>
+	<anim name="singLEFT" anim="left" x="277.44" y="88.67"/>
+	<anim name="singDOWN" anim="down" x="133.11" y="-15.11"/>
+	<anim name="singUP" anim="up" x="94.11" y="303.22"/>
+	<anim name="singRIGHT" anim="right" x="-17.78" y="183.33"/>
+	<anim name="thanos" anim="chasquido" x="86.89" y="179.22"/>
+	<anim name="ai" anim="look" x="-2.22" y="98.89"/>
+	<anim name="mispulmones" anim="respiroo" x="56.78" y="220"/>
+</character>

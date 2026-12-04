@@ -1,0 +1,105 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="cycles-hill" zoom="0.6" startCamPosX="500" startCamPosY="200">
+	<sprite name="sky" sprite="stages/cycles/sky" x="-1079" y="-212" scalex="1.3" scaley="1.2" updateHitbox="true"/>
+	<sprite name="mountains" sprite="stages/cycles/motains_alpha" x="-1250" y="-200" scale="3" updateHitbox="true"/>
+	<sprite name="clouds" sprite="stages/cycles/clouds" x="-1499" y="-500" scalex="0.95" scaley="0.55" updateHitbox="true" alpha="0.2">
+		
+		
+        
+		
+		<!-- Approximation of the Psych cloud drift. XML cannot create the             horizontally tiled FlxBackdrop used by the original Lua. -->
+		
+		
+        
+		
+		<property type="float" name="velocity.x" value="60"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="hills" sprite="stages/cycles/motains" x="-1075" y="44" scalex="0.76" scaley="0.75" updateHitbox="true"/>
+	<sprite name="waterfalls" sprite="stages/cycles/fondo animado/waterfalls" x="-1075" y="44" scalex="0.76" scaley="0.75" updateHitbox="true">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="idle" fps="12"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="water" sprite="stages/cycles/water" x="-1069" y="1000" scalex="0.8" scaley="0.55" updateHitbox="true"/>
+	<sprite name="grass" sprite="stages/cycles/grass" x="-1027" y="85" scalex="0.75" scaley="0.7" updateHitbox="true"/>
+	<sprite name="knuxd" sprite="stages/cycles/knuxd" x="-339" y="243">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="knuxd" fps="24"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="treesBack" sprite="stages/cycles/fondo animado/plant 1" x="-947" y="250" scale="0.6" updateHitbox="true" skewx="0" skewy="0">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="Símbolo 43" fps="24"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="treeFront" sprite="stages/cycles/fondo animado/plant t" x="772" y="90" scale="1.2" updateHitbox="true">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="Símbolo 50" fps="24"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="flor1" sprite="stages/cycles/fondo animado/flor" x="914" y="922" scale="0.8" updateHitbox="true">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="Símbolo 39" fps="24"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="eye" sprite="stages/cycles/fondo animado/ojo" x="-614" y="722" scale="0.8" updateHitbox="true" skewx="0" skewy="0">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="Símbolo 12" fps="24"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="flor2" sprite="stages/cycles/fondo animado/flor 2" x="-414" y="1022" scale="0.8" updateHitbox="true">
+		
+		
+        
+		
+		<anim loop="true" name="idle" anim="Símbolo 40" fps="24"/>
+		
+		
+    
+	
+	</sprite>
+	<sprite name="plant" sprite="stages/cycles/fondo animado/plant" x="1100" y="800" scale="0.8" updateHitbox="true" flipX="true"/>
+	<girlfriend x="258" y="617" alpha="0"/>
+	<dad x="-278" y="1068" camyoffset="-50"/>
+	<boyfriend x="433" y="910" camyoffset="-100"/>
+</stage>

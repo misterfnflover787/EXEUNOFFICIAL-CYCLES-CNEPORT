@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Text (';' separates words, blank clears)",
+			"type": "String",
+			"defValue": ""
+		},
+		{
+			"name": "Word index, Hex color",
+			"type": "String",
+			"defValue": "1, FF0000"
+		}
+	]
+}

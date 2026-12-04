@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Enabled (true/false)",
+			"type": "String",
+			"defValue": "true"
+		},
+		{
+			"name": "",
+			"type": "String",
+			"defValue": ""
+		}
+	]
+}

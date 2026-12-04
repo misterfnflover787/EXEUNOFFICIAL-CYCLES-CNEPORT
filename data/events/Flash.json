@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Color, Duration",
+			"type": "String",
+			"defValue": "FFFFFF, 1"
+		},
+		{
+			"name": "Camera (game/hud)",
+			"type": "String",
+			"defValue": "game"
+		}
+	]
+}

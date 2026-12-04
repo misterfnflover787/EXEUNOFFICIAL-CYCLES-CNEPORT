@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Character",
+			"type": "String",
+			"defValue": ""
+		},
+		{
+			"name": "'remove' to delete",
+			"type": "String",
+			"defValue": ""
+		}
+	]
+}

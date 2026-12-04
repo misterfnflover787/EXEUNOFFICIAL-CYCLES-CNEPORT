@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "game | hud | other",
+			"type": "String",
+			"defValue": "game"
+		},
+		{
+			"name": "Alpha, Time",
+			"type": "String",
+			"defValue": "1, 1"
+		}
+	]
+}

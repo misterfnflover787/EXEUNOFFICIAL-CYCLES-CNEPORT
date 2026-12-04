@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "overlay | tweenObject | revealHUD | hideEverything",
+			"type": "String",
+			"defValue": "overlay"
+		},
+		{
+			"name": "show/hide | object, alpha, time",
+			"type": "String",
+			"defValue": "show"
+		}
+	]
+}

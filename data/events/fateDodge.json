@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Beats to wait",
+			"type": "String",
+			"defValue": "1"
+		},
+		{
+			"name": "",
+			"type": "String",
+			"defValue": ""
+		}
+	]
+}

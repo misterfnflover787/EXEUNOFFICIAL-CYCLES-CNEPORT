@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Zoom[, tweenNow]",
+			"type": "String",
+			"defValue": "1"
+		},
+		{
+			"name": "Time(s), Ease (only with tweenNow)",
+			"type": "String",
+			"defValue": ""
+		}
+	]
+}

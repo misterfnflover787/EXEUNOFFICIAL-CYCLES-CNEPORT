@@ -1,0 +1,19 @@
+{
+	"params": [
+		{
+			"name": "Animation",
+			"type": "String",
+			"defValue": "idle"
+		},
+		{
+			"name": "Character (dad/bf/gf)",
+			"type": "String",
+			"defValue": "dad"
+		},
+		{
+			"name": "Force",
+			"type": "Bool",
+			"defValue": true
+		}
+	]
+}
