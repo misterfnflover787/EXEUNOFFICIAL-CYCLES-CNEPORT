@@ -39,6 +39,22 @@
 		},
 		{
 			"params": [
+				0.45,
+				"camGame"
+			],
+			"name": "Add Camera Zoom",
+			"time": 9807.70230769231
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 9807.70230769231
+		},
+		{
+			"params": [
 				"overlay",
 				"hide"
 			],
