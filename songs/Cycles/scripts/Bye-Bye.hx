@@ -117,6 +117,9 @@ function onEvent(e) {
         if (byeSound != null && byeSound.playing)
             return;
 
+        if (dad != null)
+            dad.playAnim("mispulmones", true);
+
         muteDadVocals();
 
         byeSound = FlxG.sound.play(
