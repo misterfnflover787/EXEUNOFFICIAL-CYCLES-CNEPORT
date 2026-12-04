@@ -22,7 +22,8 @@ function isExeMenuState(name:String):Bool {
 		|| name == "EXETitle"
 		|| name == "EXEMenu"
 		|| name == "OptionsMenu"
-		|| name == "CreditsMain";
+		|| name == "CreditsMain"
+		|| name == "FreeplayState";
 }
 
 function create(event):Void {
