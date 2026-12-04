@@ -3,49 +3,88 @@ import flixel.tweens.FlxEase;
 import flixel.tweens.FlxTween;
 import flixel.util.FlxTimer;
 
-var introStarted:Bool = false;
-var introTimer:FlxTimer = null;
 var introSprites:Array<FlxSprite> = [];
+var introWaitTimer:FlxTimer = null;
+var introCleanupTimer:FlxTimer = null;
+var cameraDelayTimer:FlxTimer = null;
+var cameraUnlockTimer:FlxTimer = null;
+var cameraTween:FlxTween = null;
 
-function onStartCountdown(event) {
-    if (introStarted) return;
+var cameraLocked:Bool = true;
+var cameraState = {
+    y: 0.0,
+    zoom: 1.7
+};
 
-    event.cancelled = true;
-    introStarted = true;
+function postCreate() {
+    var black = new FlxSprite(0, 0).makeGraphic(FlxG.width, FlxG.height, 0xFF000000);
 
-    var circleAsset = Paths.image("StartScreens/cycles/circle");
-    var textAsset = Paths.image("StartScreens/cycles/text");
+    var circle = new FlxSprite().loadGraphic(Paths.image("StartScreens/cycles/circle"));
+    circle.screenCenter();
+    var circleCenterX = circle.x;
+    circle.y = (FlxG.height - circle.height) / 2;
+    circle.x = FlxG.width;
 
-    introTimer = new FlxTimer().start(0.05, function(_) {
-        camGame.snapToTarget();
+    var introText = new FlxSprite().loadGraphic(Paths.image("StartScreens/cycles/text"));
+    introText.screenCenter();
+    var textCenterX = introText.x;
+    introText.y = (FlxG.height - introText.height) / 2;
+    introText.x = -introText.width;
 
-        var black = new FlxSprite(0, 0).makeGraphic(FlxG.width, FlxG.height, 0xFF000000);
-        var circle = new FlxSprite(FlxG.width, 0).loadGraphic(circleAsset);
-        var introText = new FlxSprite(-FlxG.width, 0).loadGraphic(textAsset);
+    for (sprite in [black, circle, introText]) {
+        sprite.scrollFactor.set(0, 0);
+        sprite.cameras = [camHUD];
+    }
 
-        for (sprite in [black, circle, introText]) {
-            sprite.scrollFactor.set(0, 0);
-            sprite.cameras = [camHUD];
+    add(black);
+    add(circle);
+    add(introText);
+    introSprites = [black, circle, introText];
+
+    PlayState.instance.camFollow.setPosition(500, 0);
+    PlayState.instance.defaultCamZoom = 1.7;
+    camGame.zoom = 1.7;
+    camGame.snapToTarget();
+
+    FlxTween.tween(circle, {x: circleCenterX}, 1, {
+        ease: FlxEase.quintOut,
+        onComplete: function(_) {
+            introWaitTimer = new FlxTimer().start(0.5, function(_) {
+                fadeIntro();
+            });
         }
+    });
 
-        add(black);
-        add(circle);
-        add(introText);
-        introSprites = [black, circle, introText];
+    FlxTween.tween(introText, {x: textCenterX}, 1, {
+        ease: FlxEase.quintOut
+    });
+}
 
-        FlxTween.tween(circle, {x: 0}, 1, {
-            ease: FlxEase.quintOut,
-            onComplete: function(_) {
-                introTimer = new FlxTimer().start(0.5, function(_) {
-                    fadeIntro();
-                });
-            }
-        });
+function onCountdown(event) {
+    if (event != null)
+        event.cancelled = true;
+}
 
-        FlxTween.tween(introText, {x: 0}, 1, {
-            ease: FlxEase.quintOut
+function onSongStart() {
+    cameraDelayTimer = new FlxTimer().start(1, function(_) {
+        cameraTween = FlxTween.tween(cameraState, {y: 900.0, zoom: 0.5}, 6, {
+            ease: FlxEase.quadOut
         });
     });
+
+    cameraUnlockTimer = new FlxTimer().start(102 * 60 / (156 * 4), function(_) {
+        cameraLocked = false;
+        PlayState.instance.defaultCamZoom = 0.85;
+    });
+}
+
+function postUpdate(elapsed:Float) {
+    if (!cameraLocked)
+        return;
+
+    PlayState.instance.camFollow.setPosition(500, cameraState.y);
+    PlayState.instance.defaultCamZoom = cameraState.zoom;
+    camGame.zoom = cameraState.zoom;
 }
 
 function fadeIntro() {
@@ -54,16 +93,20 @@ function fadeIntro() {
             FlxTween.tween(sprite, {alpha: 0}, 1, {ease: FlxEase.linear});
     }
 
-    introTimer = new FlxTimer().start(1, function(_) {
+    introCleanupTimer = new FlxTimer().start(1, function(_) {
         clearIntro();
-        PlayState.instance.startCountdown();
     });
 }
 
 function clearIntro() {
-    if (introTimer != null) {
-        introTimer.cancel();
-        introTimer = null;
+    if (introWaitTimer != null) {
+        introWaitTimer.cancel();
+        introWaitTimer = null;
+    }
+
+    if (introCleanupTimer != null) {
+        introCleanupTimer.cancel();
+        introCleanupTimer = null;
     }
 
     for (sprite in introSprites) {
@@ -74,4 +117,17 @@ function clearIntro() {
     }
 
     introSprites = [];
+}
+
+function destroy() {
+    clearIntro();
+
+    if (cameraDelayTimer != null)
+        cameraDelayTimer.cancel();
+
+    if (cameraUnlockTimer != null)
+        cameraUnlockTimer.cancel();
+
+    if (cameraTween != null)
+        cameraTween.cancel();
 }
