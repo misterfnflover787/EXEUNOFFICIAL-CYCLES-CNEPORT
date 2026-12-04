@@ -30,6 +30,14 @@
 			"time": 6153.8462
 		},
 		{
+			"time": 9711.53846153846,
+			"name": "Set Property",
+			"params": [
+				"camZooming",
+				"true"
+			]
+		},
+		{
 			"params": [
 				"overlay",
 				"hide"
@@ -172,21 +180,6 @@
 		},
 		{
 			"params": [
-				0
-			],
-			"name": "Camera Movement",
-			"time": 30769.2308
-		},
-		{
-			"params": [
-				"0.3, 0",
-				"0.9, circOut"
-			],
-			"name": "bloomFlash",
-			"time": 30769.2308
-		},
-		{
-			"params": [
 				"0.7",
 				""
 			],
@@ -200,6 +193,21 @@
 			],
 			"name": "Tweening Camera",
 			"time": 30769.2307692308
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 30769.2308
+		},
+		{
+			"params": [
+				"0.3, 0",
+				"0.9, circOut"
+			],
+			"name": "bloomFlash",
+			"time": 30769.2308
 		},
 		{
 			"params": [
@@ -259,18 +267,18 @@
 		},
 		{
 			"params": [
-				1
-			],
-			"name": "Camera Movement",
-			"time": 43076.9231
-		},
-		{
-			"params": [
 				"0.8",
 				""
 			],
 			"name": "Tween Camera Zoom",
 			"time": 43076.9230769231
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 43076.9231
 		},
 		{
 			"params": [
@@ -314,13 +322,6 @@
 		},
 		{
 			"params": [
-				0
-			],
-			"name": "Camera Movement",
-			"time": 55384.6154
-		},
-		{
-			"params": [
 				"1.2, true",
 				"0.5, circIn"
 			],
@@ -334,6 +335,13 @@
 			],
 			"name": "Tweening Camera",
 			"time": 55384.6153846154
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 55384.6154
 		},
 		{
 			"params": [
@@ -361,14 +369,6 @@
 		},
 		{
 			"params": [
-				"0.3, 0",
-				"0.9, circOut"
-			],
-			"name": "bloomFlash",
-			"time": 55769.2308
-		},
-		{
-			"params": [
 				"0, 0",
 				"0.9, circOut"
 			],
@@ -382,6 +382,14 @@
 			],
 			"name": "Tween Camera Zoom",
 			"time": 55769.2307692308
+		},
+		{
+			"params": [
+				"0.3, 0",
+				"0.9, circOut"
+			],
+			"name": "bloomFlash",
+			"time": 55769.2308
 		},
 		{
 			"params": [
@@ -433,18 +441,18 @@
 		},
 		{
 			"params": [
-				1
-			],
-			"name": "Camera Movement",
-			"time": 67692.3077
-		},
-		{
-			"params": [
 				"0.8",
 				""
 			],
 			"name": "Tween Camera Zoom",
 			"time": 67692.3076923077
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 67692.3077
 		},
 		{
 			"params": [
@@ -496,22 +504,6 @@
 		},
 		{
 			"params": [
-				"1.4, true",
-				"3, sineInOut"
-			],
-			"name": "Tween Camera Zoom",
-			"time": 76923.0769230769
-		},
-		{
-			"params": [
-				"80, 50",
-				"4, sineInOut"
-			],
-			"name": "Tweening Camera",
-			"time": 76923.0769230769
-		},
-		{
-			"params": [
 				"camZoomingMult",
 				"0"
 			],
@@ -525,6 +517,22 @@
 			],
 			"name": "Set Property",
 			"time": 76923.0769
+		},
+		{
+			"params": [
+				"1.4, true",
+				"3, sineInOut"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 76923.0769230769
+		},
+		{
+			"params": [
+				"80, 50",
+				"4, sineInOut"
+			],
+			"name": "Tweening Camera",
+			"time": 76923.0769230769
 		},
 		{
 			"params": [
@@ -637,14 +645,6 @@
 		},
 		{
 			"params": [
-				"1, true",
-				"2, backOut"
-			],
-			"name": "Tween Camera Zoom",
-			"time": 104615.384615384
-		},
-		{
-			"params": [
 				"20, 0",
 				"0.1, circOut"
 			],
@@ -653,19 +653,27 @@
 		},
 		{
 			"params": [
-				"-320, 180",
-				"1, backOut"
-			],
-			"name": "Tweening Camera",
-			"time": 104615.384615384
-		},
-		{
-			"params": [
 				"camHUD.alpha",
 				"0"
 			],
 			"name": "Set Property",
 			"time": 104615.3846
+		},
+		{
+			"params": [
+				"1, true",
+				"2, backOut"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 104615.384615384
+		},
+		{
+			"params": [
+				"-320, 180",
+				"1, backOut"
+			],
+			"name": "Tweening Camera",
+			"time": 104615.384615384
 		},
 		{
 			"params": [
@@ -759,6 +767,22 @@
 		},
 		{
 			"params": [
+				"0, 0",
+				"0.001, linear"
+			],
+			"name": "Tweening Camera",
+			"time": 106153.846153846
+		},
+		{
+			"params": [
+				"0.7",
+				""
+			],
+			"name": "Tween Camera Zoom",
+			"time": 106153.846153846
+		},
+		{
+			"params": [
 				"0.3, 0",
 				"0.9, circOut"
 			],
@@ -783,27 +807,11 @@
 		},
 		{
 			"params": [
-				"0, 0",
-				"0.001, linear"
-			],
-			"name": "Tweening Camera",
-			"time": 106153.846153846
-		},
-		{
-			"params": [
 				"false",
 				""
 			],
 			"name": "cameracenter",
 			"time": 106153.8462
-		},
-		{
-			"params": [
-				"0.7",
-				""
-			],
-			"name": "Tween Camera Zoom",
-			"time": 106153.846153846
 		},
 		{
 			"params": [
@@ -911,19 +919,19 @@
 		},
 		{
 			"params": [
-				"0.75",
-				""
-			],
-			"name": "Tween Camera Zoom",
-			"time": 109230.769230769
-		},
-		{
-			"params": [
 				"E; A;GO;RA; EU; VOU; A;TRÁS; DE; VO;CÊ;",
 				"11, 453301"
 			],
 			"name": "Normal Lyrics Bye-Bye",
 			"time": 109230.7692
+		},
+		{
+			"params": [
+				"0.75",
+				""
+			],
+			"name": "Tween Camera Zoom",
+			"time": 109230.769230769
 		},
 		{
 			"params": [
@@ -967,19 +975,19 @@
 		},
 		{
 			"params": [
-				"1",
-				""
-			],
-			"name": "Tween Camera Zoom",
-			"time": 111538.461538461
-		},
-		{
-			"params": [
 				"DI;GA; BYE;BYE;",
 				"4, FF0000"
 			],
 			"name": "Normal Lyrics Bye-Bye",
 			"time": 111538.4615
+		},
+		{
+			"params": [
+				"1",
+				""
+			],
+			"name": "Tween Camera Zoom",
+			"time": 111538.461538461
 		},
 		{
 			"params": [
@@ -1046,6 +1054,14 @@
 		},
 		{
 			"params": [
+				"0.8",
+				""
+			],
+			"name": "Tween Camera Zoom",
+			"time": 118461.538461538
+		},
+		{
+			"params": [
 				0
 			],
 			"name": "Camera Movement",
@@ -1058,14 +1074,6 @@
 			],
 			"name": "bloomFlash",
 			"time": 118461.5385
-		},
-		{
-			"params": [
-				"0.8",
-				""
-			],
-			"name": "Tween Camera Zoom",
-			"time": 118461.538461538
 		},
 		{
 			"params": [
@@ -1100,13 +1108,6 @@
 		},
 		{
 			"params": [
-				0
-			],
-			"name": "Camera Movement",
-			"time": 126153.8462
-		},
-		{
-			"params": [
 				"0.8",
 				""
 			],
@@ -1115,10 +1116,10 @@
 		},
 		{
 			"params": [
-				1
+				0
 			],
 			"name": "Camera Movement",
-			"time": 127692.3077
+			"time": 126153.8462
 		},
 		{
 			"params": [
@@ -1130,11 +1131,26 @@
 		},
 		{
 			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 127692.3077
+		},
+		{
+			"params": [
 				"1",
 				""
 			],
 			"name": "Tween Camera Zoom",
 			"time": 129230.769230769
+		},
+		{
+			"params": [
+				"0.7",
+				""
+			],
+			"name": "Tween Camera Zoom",
+			"time": 130769.230769231
 		},
 		{
 			"params": [
@@ -1145,11 +1161,11 @@
 		},
 		{
 			"params": [
-				"0.7",
-				""
+				"0, -50",
+				"0.4, circOut"
 			],
-			"name": "Tween Camera Zoom",
-			"time": 130769.230769231
+			"name": "brightnessFlash",
+			"time": 132307.6923
 		},
 		{
 			"params": [
@@ -1169,17 +1185,17 @@
 		},
 		{
 			"params": [
-				"0, -50",
-				"0.4, circOut"
-			],
-			"name": "brightnessFlash",
-			"time": 132307.6923
-		},
-		{
-			"params": [
 				1
 			],
 			"name": "Camera Movement",
+			"time": 133846.1538
+		},
+		{
+			"params": [
+				"-80, 0",
+				"0.3, circOut"
+			],
+			"name": "brightnessFlash",
 			"time": 133846.1538
 		},
 		{
@@ -1197,14 +1213,6 @@
 			],
 			"name": "Tweening Camera",
 			"time": 133846.153846154
-		},
-		{
-			"params": [
-				"-80, 0",
-				"0.3, circOut"
-			],
-			"name": "brightnessFlash",
-			"time": 133846.1538
 		},
 		{
 			"params": [
@@ -1248,6 +1256,14 @@
 		{
 			"params": [
 				"0, 0",
+				"0.1, linear"
+			],
+			"name": "brightnessFlash",
+			"time": 136923.0769
+		},
+		{
+			"params": [
+				"0, 0",
 				"0.001, linear"
 			],
 			"name": "Tweening Camera",
@@ -1260,14 +1276,6 @@
 			],
 			"name": "Tween Camera Zoom",
 			"time": 136923.076923077
-		},
-		{
-			"params": [
-				"0, 0",
-				"0.1, linear"
-			],
-			"name": "brightnessFlash",
-			"time": 136923.0769
 		},
 		{
 			"params": [
@@ -1294,14 +1302,6 @@
 		},
 		{
 			"params": [
-				"1.1, true",
-				"1.4, sineInOut"
-			],
-			"name": "Tween Camera Zoom",
-			"time": 141538.461538461
-		},
-		{
-			"params": [
 				"camZoomingMult",
 				"0"
 			],
@@ -1318,11 +1318,11 @@
 		},
 		{
 			"params": [
-				"0.3, 0",
-				"0.9, circOut"
+				"1.1, true",
+				"1.4, sineInOut"
 			],
-			"name": "bloomFlash",
-			"time": 143076.9231
+			"name": "Tween Camera Zoom",
+			"time": 141538.461538461
 		},
 		{
 			"params": [
@@ -1331,6 +1331,14 @@
 			],
 			"name": "Tween Camera Zoom",
 			"time": 143076.923076923
+		},
+		{
+			"params": [
+				"0.3, 0",
+				"0.9, circOut"
+			],
+			"name": "bloomFlash",
+			"time": 143076.9231
 		},
 		{
 			"params": [
@@ -1358,22 +1366,6 @@
 		},
 		{
 			"params": [
-				"0.9, true",
-				"3, quadInOut"
-			],
-			"name": "Tween Camera Zoom",
-			"time": 144807.692307692
-		},
-		{
-			"params": [
-				"-510, 40",
-				"3, quadInOut"
-			],
-			"name": "Tweening Camera",
-			"time": 144807.692307692
-		},
-		{
-			"params": [
 				"camZoomingMult",
 				"0"
 			],
@@ -1387,6 +1379,22 @@
 			],
 			"name": "Set Property",
 			"time": 144807.6923
+		},
+		{
+			"params": [
+				"0.9, true",
+				"3, quadInOut"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 144807.692307692
+		},
+		{
+			"params": [
+				"-510, 40",
+				"3, quadInOut"
+			],
+			"name": "Tweening Camera",
+			"time": 144807.692307692
 		},
 		{
 			"params": [
@@ -1423,12 +1431,6 @@
 		{
 			"keyCount": 4,
 			"notes": [
-				{
-					"id": 2,
-					"sLen": 0,
-					"time": 9711.53846153846,
-					"type": 1
-				},
 				{
 					"id": 1,
 					"sLen": 0,
