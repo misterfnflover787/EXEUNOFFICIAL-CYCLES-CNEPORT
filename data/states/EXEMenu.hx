@@ -11,6 +11,7 @@
 import flixel.text.FlxTextBorderStyle;
 import funkin.menus.credits.CreditsMain;
 import funkin.options.OptionsMenu;
+import funkin.menus.ModSwitchMenu;
 import funkin.backend.MusicBeatState;
 
 // persists across state reloads, like the original public static
@@ -238,6 +239,13 @@ function update(elapsed:Float) {
 	if (introDone) updateShadow(elapsed);
 
 	if (canInteract && introDone && !isBlinking) {
+		if (controls.SWITCHMOD) {
+			openSubState(new ModSwitchMenu());
+			persistentUpdate = false;
+			persistentDraw = true;
+			return;
+		}
+
 		updateScrollInput(elapsed);
 
 		if (controls.BACK) {
