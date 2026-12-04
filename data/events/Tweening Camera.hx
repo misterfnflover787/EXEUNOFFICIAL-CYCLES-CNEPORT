@@ -1,25 +1,10 @@
 import flixel.tweens.FlxEase;
 import flixel.tweens.FlxTween;
-import funkin.backend.utils.CoolUtil;
 
 var cameraOffsetTween:FlxTween = null;
 
 function getEase(value:String) {
-    var name = StringTools.trim(value);
-    var suffix = "";
-
-    if (StringTools.endsWith(name, "InOut")) {
-        suffix = "InOut";
-        name = name.substr(0, name.length - suffix.length);
-    } else if (StringTools.endsWith(name, "Out")) {
-        suffix = "Out";
-        name = name.substr(0, name.length - suffix.length);
-    } else if (StringTools.endsWith(name, "In")) {
-        suffix = "In";
-        name = name.substr(0, name.length - suffix.length);
-    }
-
-    var result = CoolUtil.flxeaseFromString(name, suffix);
+    var result = Reflect.field(FlxEase, StringTools.trim(value));
     return result == null ? FlxEase.linear : result;
 }
 
