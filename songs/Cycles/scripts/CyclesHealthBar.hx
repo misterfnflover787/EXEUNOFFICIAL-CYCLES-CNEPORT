@@ -1,4 +1,6 @@
 
+import flixel.tweens.FlxEase;
+import flixel.tweens.FlxTween;
 import flixel.ui.FlxBar;
 
 var hudFrameAsset:String = "game/healthBar";
@@ -16,6 +18,73 @@ var iconVerticalOffset:Float = -10;
 var healthIconScale:Float = 0.85;
 var healthSmoothSpeed:Float = 10;
 var healthSmoothObject:Dynamic = {value: 0.0};
+var healthHudHidden:Bool = false;
+var healthHudBgY:Float = 0;
+var healthHudBarY:Float = 0;
+var healthHudLabelTargets:Array<Dynamic> = [];
+
+
+function hideHealthHud() {
+    if (healthHudHidden || healthBarBG == null || healthBar == null)
+        return;
+
+    healthHudBgY = healthBarBG.y;
+    healthHudBarY = healthBar.y;
+
+    var offset:Float = 800 - healthHudBgY;
+    healthBarBG.y = 800;
+    healthBar.y += offset;
+
+    healthHudLabelTargets = [];
+
+    for (label in [accuracyTxt, missesTxt, scoreTxt]) {
+        if (label == null)
+            continue;
+
+        healthHudLabelTargets.push({
+            object: label,
+            y: label.y
+        });
+
+        label.y += offset;
+    }
+
+    healthHudHidden = true;
+    updateHealthIconPositions();
+    updateHealthDivider();
+}
+
+function revealHealthHud() {
+    if (!healthHudHidden)
+        return;
+
+    FlxTween.cancelTweensOf(healthBarBG);
+    FlxTween.cancelTweensOf(healthBar);
+
+    FlxTween.tween(healthBarBG, {y: healthHudBgY}, 0.8, {
+        ease: FlxEase.quartOut
+    });
+
+    FlxTween.tween(healthBar, {y: healthHudBarY}, 0.8, {
+        ease: FlxEase.quartOut
+    });
+
+    for (target in healthHudLabelTargets) {
+        FlxTween.tween(target.object, {y: target.y}, 0.8, {
+            ease: FlxEase.quartOut
+        });
+    }
+
+    healthHudHidden = false;
+}
+
+function onEvent(e) {
+    if (e == null || e.event == null || e.event.name != "cyclesEvents" || e.event.params == null)
+        return;
+
+    if (e.event.params.length > 0 && Std.string(e.event.params[0]) == "revealHUD")
+        revealHealthHud();
+}
 
 function updateHealthIconPositions() {
     if (healthBarBG == null || iconArray == null) return;
@@ -153,6 +222,8 @@ function postCreate() {
         label.x = counterX;
         label.y = counterY;
     }
+
+    hideHealthHud();
 }
 
 function update(elapsed:Float) {

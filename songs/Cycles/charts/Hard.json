@@ -226,7 +226,7 @@
         0
       ],
       "name": "Camera Movement",
-      "time": 30769.2308
+      "time": 30769.2408
     },
     {
       "params": [
@@ -437,7 +437,7 @@
         50
       ],
       "name": "Camera Movement",
-      "time": 55384.6154
+      "time": 55384.6254
     },
     {
       "params": [
@@ -777,7 +777,7 @@
         0
       ],
       "name": "Camera Movement",
-      "time": 80000
+      "time": 80000.01
     },
     {
       "params": [
@@ -906,7 +906,7 @@
         180
       ],
       "name": "Camera Movement",
-      "time": 104615.3846
+      "time": 104615.3946
     },
     {
       "params": [
@@ -948,7 +948,7 @@
         ""
       ],
       "name": "triggerByeByeChance",
-      "time": 105096.1538
+      "time": 105096.1638
     },
     {
       "params": [
@@ -1592,7 +1592,7 @@
         0
       ],
       "name": "Camera Movement",
-      "time": 133846.1538
+      "time": 133846.1638
     },
     {
       "params": [
@@ -1663,7 +1663,7 @@
         0
       ],
       "name": "Camera Movement",
-      "time": 136923.0769
+      "time": 136923.0869
     },
     {
       "params": [

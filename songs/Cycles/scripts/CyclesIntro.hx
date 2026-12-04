@@ -2,19 +2,18 @@ import flixel.FlxSprite;
 import flixel.tweens.FlxEase;
 import flixel.tweens.FlxTween;
 import flixel.util.FlxTimer;
+import funkin.backend.system.Conductor;
 
 var introSprites:Array<FlxSprite> = [];
 var introWaitTimer:FlxTimer = null;
 var introCleanupTimer:FlxTimer = null;
 var cameraDelayTimer:FlxTimer = null;
-var cameraUnlockTimer:FlxTimer = null;
-var cameraTween:FlxTween = null;
 
 var cameraLocked:Bool = true;
-var cameraState = {
-    y: 0.0,
-    zoom: 1.7
-};
+var transitionStarted:Bool = false;
+var currentCamY:Float = 0;
+var currentZoom:Float = 1.7;
+var transitionStartTime:Float = 0;
 
 function postCreate() {
     var black = new FlxSprite(0, 0).makeGraphic(FlxG.width, FlxG.height, 0xFF000000);
@@ -66,15 +65,14 @@ function onCountdown(event) {
 }
 
 function onSongStart() {
-    cameraDelayTimer = new FlxTimer().start(1, function(_) {
-        cameraTween = FlxTween.tween(cameraState, {y: 900.0, zoom: 0.5}, 6, {
-            ease: FlxEase.quadOut
-        });
-    });
+    cameraLocked = true;
+    transitionStarted = false;
+    currentCamY = 0;
+    currentZoom = 1.7;
 
-    cameraUnlockTimer = new FlxTimer().start(102 * 60 / (156 * 4), function(_) {
-        cameraLocked = false;
-        PlayState.instance.defaultCamZoom = 0.85;
+    cameraDelayTimer = new FlxTimer().start(1, function(_) {
+        transitionStarted = true;
+        transitionStartTime = Conductor.songPosition / 1000;
     });
 }
 
@@ -82,9 +80,23 @@ function postUpdate(elapsed:Float) {
     if (!cameraLocked)
         return;
 
-    PlayState.instance.camFollow.setPosition(500, cameraState.y);
-    PlayState.instance.defaultCamZoom = cameraState.zoom;
-    camGame.zoom = cameraState.zoom;
+    if (transitionStarted) {
+        var time = Conductor.songPosition / 1000 - transitionStartTime;
+        var progress = Math.max(0, Math.min(time / 6, 1));
+        var eased = 1 - Math.pow(1 - progress, 2);
+
+        currentCamY = 900 * eased;
+        currentZoom = 1.7 + (0.5 - 1.7) * eased;
+    }
+
+    PlayState.instance.camFollow.setPosition(500, currentCamY);
+    PlayState.instance.defaultCamZoom = currentZoom;
+    camGame.zoom = currentZoom;
+}
+
+function stepHit(step:Int) {
+    if (cameraLocked && step > 101)
+        cameraLocked = false;
 }
 
 function fadeIntro() {
@@ -122,12 +134,8 @@ function clearIntro() {
 function destroy() {
     clearIntro();
 
-    if (cameraDelayTimer != null)
+    if (cameraDelayTimer != null) {
         cameraDelayTimer.cancel();
-
-    if (cameraUnlockTimer != null)
-        cameraUnlockTimer.cancel();
-
-    if (cameraTween != null)
-        cameraTween.cancel();
+        cameraDelayTimer = null;
+    }
 }
