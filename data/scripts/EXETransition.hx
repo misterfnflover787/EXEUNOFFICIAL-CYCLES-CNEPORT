@@ -39,12 +39,6 @@ function create(event):Void {
 	var fromState = getStateName(FlxG.state);
 	var toState = event.newState == null ? fromState : getStateName(event.newState);
 
-	if (event.transOut && fromState == "EXEMenu" && toState == "SoundTestState") {
-		event.cancelled = true;
-		finishImmediately = true;
-		return;
-	}
-
 	if (!event.transOut && fromState == "SoundTestState") {
 		event.cancelled = true;
 		finishImmediately = true;
