@@ -1,0 +1,98 @@
+{
+  "en-US": {
+    "gameover.lordx.1": "Hello.... Old friend.",
+    "gameover.lordx.2": "I am the first, but not the original.",
+    "gameover.lordx.3": "Do you enjoy the improvements I've made?",
+    "gameover.lordx.4": "Once I have your soul, we will play forever."
+  },
+  "en-PIRATE": {
+    "gameover.lordx.1": "Ahoy.... Old friend.",
+    "gameover.lordx.2": "I be the first, but not the original.",
+    "gameover.lordx.3": "Do ye enjoy the improvements I've made?",
+    "gameover.lordx.4": "Once I have yer soul, we'll play forevermore."
+  },
+  "es-419": {
+    "gameover.lordx.1": "Hola.... Viejo amigo.",
+    "gameover.lordx.2": "Soy el primero, pero no el original.",
+    "gameover.lordx.3": "¿Disfrutas las mejoras que hice?",
+    "gameover.lordx.4": "Una vez que tenga tu alma, jugaremos para siempre."
+  },
+  "pt-BR": {
+    "gameover.lordx.1": "Olá.... Velho amigo.",
+    "gameover.lordx.2": "Eu sou o primeiro, mas não o original.",
+    "gameover.lordx.3": "Está gostando das melhorias que eu fiz?",
+    "gameover.lordx.4": "Quando eu tiver sua alma, vamos brincar para sempre."
+  },
+  "fr-FR": {
+    "gameover.lordx.1": "Bonjour.... Vieil ami.",
+    "gameover.lordx.2": "Je suis le premier, mais pas l'original.",
+    "gameover.lordx.3": "Apprécies-tu les améliorations que j'ai faites ?",
+    "gameover.lordx.4": "Une fois que j'aurai ton âme, nous jouerons pour toujours."
+  },
+  "de-DE": {
+    "gameover.lordx.1": "Hallo.... Alter Freund.",
+    "gameover.lordx.2": "Ich bin der Erste, aber nicht das Original.",
+    "gameover.lordx.3": "Gefallen dir die Verbesserungen, die ich vorgenommen habe?",
+    "gameover.lordx.4": "Sobald ich deine Seele habe, spielen wir für immer."
+  },
+  "it-IT": {
+    "gameover.lordx.1": "Ciao.... Vecchio amico.",
+    "gameover.lordx.2": "Sono il primo, ma non l'originale.",
+    "gameover.lordx.3": "Ti piacciono i miglioramenti che ho fatto?",
+    "gameover.lordx.4": "Una volta che avrò la tua anima, giocheremo per sempre."
+  },
+  "pl-PL": {
+    "gameover.lordx.1": "Witaj.... Stary przyjacielu.",
+    "gameover.lordx.2": "Jestem pierwszy, ale nie oryginalny.",
+    "gameover.lordx.3": "Podobają ci się ulepszenia, które wprowadziłem?",
+    "gameover.lordx.4": "Kiedy zdobędę twoją duszę, będziemy bawić się wiecznie."
+  },
+  "hu-HU": {
+    "gameover.lordx.1": "Helló.... Régi barátom.",
+    "gameover.lordx.2": "Én vagyok az első, de nem az eredeti.",
+    "gameover.lordx.3": "Élvezed a fejlesztéseket, amiket végrehajtottam?",
+    "gameover.lordx.4": "Ha megszerzem a lelked, örökké játszani fogunk."
+  },
+  "tr-TR": {
+    "gameover.lordx.1": "Merhaba.... Eski dostum.",
+    "gameover.lordx.2": "Ben ilkim, ama orijinal değilim.",
+    "gameover.lordx.3": "Yaptığım geliştirmelerden hoşlanıyor musun?",
+    "gameover.lordx.4": "Ruhunu aldığımda, sonsuza dek oynayacağız."
+  },
+  "ru-RU": {
+    "gameover.lordx.1": "Здравстуй.... Старый друг.",
+    "gameover.lordx.2": "Я первый в своем роде, но не истинный.",
+    "gameover.lordx.3": "Тебе нравятся улучшения, которые я сделал?",
+    "gameover.lordx.4": "Когда твоя душа станет моей, мы будем играть вечно."
+  },
+  "uk-UA": {
+    "gameover.lordx.1": "Здрастуй..... Старий друже.",
+    "gameover.lordx.2": "Я перший, але не оригінал.",
+    "gameover.lordx.3": "Тобі подобаються покращення, які я зробив?",
+    "gameover.lordx.4": "Коли твоя душа стане моєю, ми гратимемо вічно."
+  },
+  "uz-UZ": {
+    "gameover.lordx.1": "Salom.... Eski do‘stim.",
+    "gameover.lordx.2": "Men birinchiman, lekin asli emasman.",
+    "gameover.lordx.3": "Men qilgan yaxshilanishlar senga yoqyaptimi?",
+    "gameover.lordx.4": "Joningni olganimdan so‘ng, abadiy o‘ynaymiz."
+  },
+  "ja-JP": {
+    "gameover.lordx.1": "やあ…。古き友よ。",
+    "gameover.lordx.2": "我は最初の者、だが本物ではない。",
+    "gameover.lordx.3": "我が施した改良を楽しんでいるか？",
+    "gameover.lordx.4": "お前の魂を手に入れたら、永遠に遊ぼう。"
+  },
+  "ko-KR": {
+    "gameover.lordx.1": "안녕…. 오랜 친구여.",
+    "gameover.lordx.2": "나는 최초지만, 원본은 아니다.",
+    "gameover.lordx.3": "내가 만든 개선점이 마음에 드나?",
+    "gameover.lordx.4": "네 영혼을 손에 넣으면, 우리는 영원히 놀게 될 거다."
+  },
+  "zh-CN": {
+    "gameover.lordx.1": "你好……老朋友。",
+    "gameover.lordx.2": "我是第一个，但不是原版。",
+    "gameover.lordx.3": "你喜欢我做的改进吗？",
+    "gameover.lordx.4": "一旦得到你的灵魂，我们就能永远玩下去。"
+  }
+}

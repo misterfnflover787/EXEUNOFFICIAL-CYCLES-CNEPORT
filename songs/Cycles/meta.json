@@ -1,0 +1,19 @@
+{
+	"composer": [
+		"MeDicenKay",
+		"Kiv.FLP"
+	],
+	"customValues": {},
+	"color": "#CD7921",
+	"opponentModeAllowed": false,
+	"icon": "lord-x",
+	"difficulties": [
+		"Hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Cycles",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 156
+}
