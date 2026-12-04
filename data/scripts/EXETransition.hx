@@ -1,5 +1,6 @@
 var fadeOverlay:FlxSprite = null;
 var fadeTween:FlxTween = null;
+var finishImmediately:Bool = false;
 
 function getStateName(target:Dynamic):String {
 	if (target == null) return "";
@@ -38,15 +39,21 @@ function create(event):Void {
 	var fromState = getStateName(FlxG.state);
 	var toState = event.newState == null ? fromState : getStateName(event.newState);
 
-	// Sound Test keeps its existing CNE transitions and its own song-launch fade.
-	if (fromState == "SoundTestState" || toState == "SoundTestState")
+	if (event.transOut && fromState == "EXEMenu" && toState == "SoundTestState") {
+		event.cancelled = true;
+		finishImmediately = true;
 		return;
+	}
 
-	// Cycles launched from Sound Test return through FreeplayState; keep that route unchanged too.
+	if (!event.transOut && fromState == "SoundTestState") {
+		event.cancelled = true;
+		finishImmediately = true;
+		return;
+	}
+
 	if (toState == "FreeplayState" && isSoundTestReturn())
 		return;
 
-	// Leave unrelated gameplay and engine states on the default CNE transition.
 	if (!isExeMenuState(fromState) && !isExeMenuState(toState))
 		return;
 
@@ -77,10 +84,17 @@ function create(event):Void {
 	);
 }
 
+function postUpdate(elapsed:Float):Void {
+	if (!finishImmediately) return;
+	finishImmediately = false;
+	finish();
+}
+
 function destroy():Void {
 	if (fadeTween != null) {
 		fadeTween.cancel();
 		fadeTween = null;
 	}
 	fadeOverlay = null;
+	finishImmediately = false;
 }
