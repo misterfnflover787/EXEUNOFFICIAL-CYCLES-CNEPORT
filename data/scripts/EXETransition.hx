@@ -16,6 +16,14 @@ function getStateName(target:Dynamic):String {
 	return dot >= 0 ? fullName.substr(dot + 1) : fullName;
 }
 
+function isSoundTestReturn():Bool {
+	var song = PlayState.SONG;
+	return song != null
+		&& song.meta != null
+		&& song.meta.customValues != null
+		&& Reflect.field(song.meta.customValues, "exeReturnToSoundTest") == true;
+}
+
 function isExeMenuState(name:String):Bool {
 	return name == "TitleState"
 		|| name == "MainMenuState"
@@ -32,6 +40,10 @@ function create(event):Void {
 
 	// Sound Test keeps its existing CNE transitions and its own song-launch fade.
 	if (fromState == "SoundTestState" || toState == "SoundTestState")
+		return;
+
+	// Cycles launched from Sound Test return through FreeplayState; keep that route unchanged too.
+	if (toState == "FreeplayState" && isSoundTestReturn())
 		return;
 
 	// Leave unrelated gameplay and engine states on the default CNE transition.
