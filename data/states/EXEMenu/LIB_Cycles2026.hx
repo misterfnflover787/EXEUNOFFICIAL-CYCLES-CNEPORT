@@ -11,6 +11,7 @@
 import flixel.text.FlxTextBorderStyle;
 import funkin.menus.credits.CreditsMain;
 import funkin.options.OptionsMenu;
+import funkin.backend.MusicBeatState;
 
 // persists across state reloads, like the original public static
 static var selectedOptionIndex:Int = 2;
@@ -71,8 +72,9 @@ function playExeSound(name:String, ?volume:Float = 1, ?fallback:String = null):V
 		FlxG.sound.play(Paths.sound(fallback), volume * Options.volumeSFX);
 }
 
-function goTo(newState:Dynamic):Void {
-	// Let MusicBeatState handle the normal CNE transition in both directions.
+function goTo(newState:Dynamic, ?skipTransitionIn:Bool = false):Void {
+	MusicBeatState.skipTransOut = false;
+	MusicBeatState.skipTransIn = skipTransitionIn;
 	FlxG.switchState(newState);
 }
 
@@ -326,7 +328,7 @@ function executeOption():Void {
 	if (selectedOptionIndex != 4 && FlxG.sound.music != null) FlxG.sound.music.fadeOut(0.3);
 
 	switch (selectedOptionIndex) {
-		case 0: goTo(new ModState("SoundTestState"));
+		case 0: goTo(new ModState("SoundTestState"), true);
 		case 1: return;
 		case 2: return;
 		case 3: goTo(new CreditsMain()); // original ExtrasMenu is not part of this port; CNE credits is the closest built-in
