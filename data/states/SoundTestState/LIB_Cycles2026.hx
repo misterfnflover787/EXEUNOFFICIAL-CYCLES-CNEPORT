@@ -53,9 +53,9 @@ function playExeSound(name:String, ?volume:Float = 1, ?fallback:String = null):V
 		FlxG.sound.play(Paths.sound(fallback), volume * Options.volumeSFX);
 }
 
-function goTo(newState:Dynamic):Void {
-	MusicBeatState.skipTransOut = true;
-	MusicBeatState.skipTransIn = true;
+function goTo(newState:Dynamic, ?skipTransitionOut:Bool = true, ?skipTransitionIn:Bool = true):Void {
+	MusicBeatState.skipTransOut = skipTransitionOut;
+	MusicBeatState.skipTransIn = skipTransitionIn;
 	FlxG.switchState(newState);
 }
 
@@ -265,7 +265,7 @@ function update(elapsed:Float) {
 	if (controls.BACK) {
 		transitioning = true;
 		if (FlxG.sound.music != null) FlxG.sound.music.fadeOut(0.3);
-		goTo(new ModState("EXEMenu"));
+		goTo(new ModState("EXEMenu"), true, false);
 		return;
 	}
 
