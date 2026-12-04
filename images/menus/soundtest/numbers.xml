@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="numbers.png">
+<SubTexture name="numbers 00000" x="15" y="0" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 10000" x="60" y="9" width="13" height="5" frameX="-2" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 20000" x="30" y="0" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 30000" x="45" y="0" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 40000" x="0" y="0" width="13" height="8" frameX="0" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 50000" x="60" y="0" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 60000" x="75" y="0" width="7" height="13" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" />
+<SubTexture name="numbers 70000" x="15" y="9" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 80000" x="30" y="9" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+<SubTexture name="numbers 90000" x="45" y="9" width="13" height="7" frameX="-1" frameY="0" frameWidth="8" frameHeight="13" rotated="true" />
+</TextureAtlas>
