@@ -1,7 +1,4 @@
 import funkin.backend.MusicBeatState;
-import flixel.tweens.FlxEase;
-import flixel.tweens.FlxTween;
-import flixel.util.FlxTimer;
 
 function onStateSwitch(event) {
     if (event == null || event.substate == null)
