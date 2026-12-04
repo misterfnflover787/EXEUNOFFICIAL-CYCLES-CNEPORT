@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Offset X, Offset Y",
+			"type": "String",
+			"defaultValue": "0, 0"
+		},
+		{
+			"name": "Duration (seconds), Ease",
+			"type": "String",
+			"defaultValue": "1, linear"
+		}
+	]
+}

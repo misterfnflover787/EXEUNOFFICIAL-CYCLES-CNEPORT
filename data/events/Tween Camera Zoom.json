@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Zoom, Tween?",
+			"type": "String",
+			"defaultValue": "1.0, true"
+		},
+		{
+			"name": "Duration (seconds), Ease",
+			"type": "String",
+			"defaultValue": "1, linear"
+		}
+	]
+}
