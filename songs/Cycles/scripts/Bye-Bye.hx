@@ -121,7 +121,7 @@ function onEvent(e) {
 
         byeSound = FlxG.sound.play(
             Paths.sound("DIGA-BYE-BYE"),
-            0.54
+            1.08
         );
 
         if (byeSound != null) {
