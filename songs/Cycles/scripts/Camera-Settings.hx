@@ -8,7 +8,7 @@ var cfg = {
 };
 var middleCamera = false;
 
-function postCreate() { defaultCamZoom = cfg.OGZoom; }
+function postCreate() { defaultCamZoom = 1.7; }
 
 function onEvent(_) {
 	if (_.event.name != "cameracenter") return;
