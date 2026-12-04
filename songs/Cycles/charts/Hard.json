@@ -100,18 +100,29 @@
     },
     {
       "params": [
-        "1.2, true",
-        "4, smootherStepInOut"
+        true,
+        1.2,
+        "camGame",
+        41.6,
+        "smootherStep",
+        "InOut",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 25192.3077
     },
     {
       "params": [
-        "120, 90",
-        "2, smootherStepInOut"
+        1,
+        true,
+        20.8,
+        "smootherStep",
+        "InOut",
+        120,
+        90
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 25192.3077
     },
     {
@@ -140,10 +151,15 @@
     },
     {
       "params": [
-        "-420, -10",
-        "4, smootherStepInOut"
+        1,
+        true,
+        41.6,
+        "smootherStep",
+        "InOut",
+        -420,
+        -10
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 26923.0769
     },
     {
@@ -187,18 +203,29 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 30769.2308
     },
     {
       "params": [
-        "0, 0",
-        "0.001, linear"
+        0,
+        true,
+        0.010400000000000001,
+        "linear",
+        "In",
+        0,
+        0
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 30769.2308
     },
     {
@@ -219,42 +246,72 @@
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 33846.1538
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 35769.2308
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 36923.0769
     },
     {
       "params": [
-        "0.75",
-        ""
+        true,
+        0.75,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 40000
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 41730.7692
     },
     {
@@ -266,50 +323,86 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 43076.9231
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 46153.8462
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 48076.9231
     },
     {
       "params": [
-        "0.75",
-        ""
+        true,
+        0.75,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 49230.7692
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 52307.6923
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 53846.1538
     },
     {
@@ -321,18 +414,29 @@
     },
     {
       "params": [
-        "1.2, true",
-        "0.5, circIn"
+        true,
+        1.2,
+        "camGame",
+        5.2,
+        "circ",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 55384.6154
     },
     {
       "params": [
-        "-50, 50",
-        "0.5, circIn"
+        0,
+        true,
+        5.2,
+        "circ",
+        "In",
+        -50,
+        50
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 55384.6154
     },
     {
@@ -369,18 +473,29 @@
     },
     {
       "params": [
-        "0, 0",
-        "0.9, circOut"
+        0,
+        true,
+        9.360000000000001,
+        "circ",
+        "Out",
+        0,
+        0
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 55769.2308
     },
     {
       "params": [
-        "0.8, true",
-        "0.9, circOut"
+        true,
+        0.8,
+        "camGame",
+        9.360000000000001,
+        "circ",
+        "Out",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 55769.2308
     },
     {
@@ -393,42 +508,72 @@
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 58461.5385
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 60000
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 60384.6154
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 61538.4615
     },
     {
       "params": [
-        "1.1",
-        ""
+        true,
+        1.1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 64615.3846
     },
     {
@@ -440,74 +585,127 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 67692.3077
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 70769.2308
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 72307.6923
     },
     {
       "params": [
-        "1.1",
-        ""
+        true,
+        1.1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 72692.3077
     },
     {
       "params": [
-        "1.2",
-        ""
+        true,
+        1.2,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 73076.9231
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 73846.1538
     },
     {
       "params": [
-        "0.86",
-        ""
+        true,
+        0.86,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 75384.6154
     },
     {
       "params": [
-        "1.4, true",
-        "3, sineInOut"
+        true,
+        1.4,
+        "camGame",
+        31.200000000000003,
+        "sine",
+        "InOut",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 76923.0769
     },
     {
       "params": [
-        "80, 50",
-        "4, sineInOut"
+        1,
+        true,
+        41.6,
+        "sine",
+        "InOut",
+        80,
+        50
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 76923.0769
     },
     {
@@ -528,18 +726,29 @@
     },
     {
       "params": [
-        "-380, -10",
-        "0.9, circIn"
+        1,
+        true,
+        9.360000000000001,
+        "circ",
+        "In",
+        -380,
+        -10
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 79134.6154
     },
     {
       "params": [
-        "0.6, true",
-        "0.9, circIn"
+        true,
+        0.6,
+        "camGame",
+        9.360000000000001,
+        "circ",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 79134.6154
     },
     {
@@ -559,10 +768,15 @@
     },
     {
       "params": [
-        "0, 0",
-        "0.9, circOut"
+        0,
+        true,
+        9.360000000000001,
+        "circ",
+        "Out",
+        0,
+        0
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 80000
     },
     {
@@ -591,18 +805,30 @@
     },
     {
       "params": [
-        "0.6",
-        ""
+        true,
+        0.6,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 84615.3846
     },
     {
       "params": [
-        "0.5",
-        ""
+        true,
+        0.5,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 85000
     },
     {
@@ -614,18 +840,30 @@
     },
     {
       "params": [
-        "0.6",
-        ""
+        true,
+        0.6,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 96923.0769
     },
     {
       "params": [
-        "0.5",
-        ""
+        true,
+        0.5,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 97307.6923
     },
     {
@@ -637,10 +875,16 @@
     },
     {
       "params": [
-        "1, true",
-        "2, backOut"
+        true,
+        1,
+        "camGame",
+        20.8,
+        "back",
+        "Out",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 104615.3846
     },
     {
@@ -653,10 +897,15 @@
     },
     {
       "params": [
-        "-320, 180",
-        "1, backOut"
+        0,
+        true,
+        10.4,
+        "back",
+        "Out",
+        -320,
+        180
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 104615.3846
     },
     {
@@ -685,11 +934,12 @@
     },
     {
       "params": [
+        0,
         "ai",
-        "dad",
-        true
+        true,
+        "LOCK"
       ],
-      "name": "Play Character Anim",
+      "name": "Play Animation",
       "time": 105096.1538
     },
     {
@@ -782,10 +1032,15 @@
     },
     {
       "params": [
-        "0, 0",
-        "0.001, linear"
+        0,
+        true,
+        0.010400000000000001,
+        "linear",
+        "In",
+        0,
+        0
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 106153.8462
     },
     {
@@ -798,10 +1053,16 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 106153.8462
     },
     {
@@ -838,10 +1099,16 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 107692.3077
     },
     {
@@ -878,10 +1145,16 @@
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 108461.5385
     },
     {
@@ -910,10 +1183,16 @@
     },
     {
       "params": [
-        "0.75",
-        ""
+        true,
+        0.75,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 109230.7692
     },
     {
@@ -950,10 +1229,16 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 110769.2308
     },
     {
@@ -966,10 +1251,16 @@
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 111538.4615
     },
     {
@@ -989,10 +1280,16 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 112307.6923
     },
     {
@@ -1005,42 +1302,72 @@
     },
     {
       "params": [
-        "0.75",
-        ""
+        true,
+        0.75,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 113846.1538
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 114615.3846
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 115384.6154
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 116923.0769
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 117692.3077
     },
     {
@@ -1060,26 +1387,44 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 118461.5385
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 121538.4615
     },
     {
       "params": [
-        "0.85",
-        ""
+        true,
+        0.85,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 123076.9231
     },
     {
@@ -1091,10 +1436,16 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 124615.3846
     },
     {
@@ -1106,10 +1457,16 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 126153.8462
     },
     {
@@ -1121,18 +1478,30 @@
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 127692.3077
     },
     {
       "params": [
-        "1",
-        ""
+        true,
+        1,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 129230.7692
     },
     {
@@ -1144,26 +1513,43 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 130769.2308
     },
     {
       "params": [
-        "1, true",
-        "0.9, circOut"
+        true,
+        1,
+        "camGame",
+        9.360000000000001,
+        "circ",
+        "Out",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 132307.6923
     },
     {
       "params": [
-        "-90, 80",
-        "0.9, circOut"
+        0,
+        true,
+        9.360000000000001,
+        "circ",
+        "Out",
+        -90,
+        80
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 132307.6923
     },
     {
@@ -1183,18 +1569,29 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 133846.1538
     },
     {
       "params": [
-        "0, 0",
-        "0.001, linear"
+        1,
+        true,
+        0.010400000000000001,
+        "linear",
+        "In",
+        0,
+        0
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 133846.1538
     },
     {
@@ -1207,18 +1604,29 @@
     },
     {
       "params": [
-        "1, true",
-        "0.9, circOut"
+        true,
+        1,
+        "camGame",
+        9.360000000000001,
+        "circ",
+        "Out",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 135384.6154
     },
     {
       "params": [
-        "90, 80",
-        "0.9, circOut"
+        1,
+        true,
+        9.360000000000001,
+        "circ",
+        "Out",
+        90,
+        80
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 135384.6154
     },
     {
@@ -1246,18 +1654,29 @@
     },
     {
       "params": [
-        "0, 0",
-        "0.001, linear"
+        0,
+        true,
+        0.010400000000000001,
+        "linear",
+        "In",
+        0,
+        0
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 136923.0769
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 136923.0769
     },
     {
@@ -1270,10 +1689,16 @@
     },
     {
       "params": [
-        "0.9",
-        ""
+        true,
+        0.9,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 138461.5385
     },
     {
@@ -1285,18 +1710,30 @@
     },
     {
       "params": [
-        "0.8",
-        ""
+        true,
+        0.8,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 140000
     },
     {
       "params": [
-        "1.1, true",
-        "1.4, sineInOut"
+        true,
+        1.1,
+        "camGame",
+        14.559999999999999,
+        "sine",
+        "InOut",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 141538.4615
     },
     {
@@ -1325,10 +1762,16 @@
     },
     {
       "params": [
-        "0.7",
-        ""
+        true,
+        0.7,
+        "camGame",
+        4,
+        "CLASSIC",
+        "In",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 143076.9231
     },
     {
@@ -1357,18 +1800,29 @@
     },
     {
       "params": [
-        "0.9, true",
-        "3, quadInOut"
+        true,
+        0.9,
+        "camGame",
+        31.200000000000003,
+        "quad",
+        "InOut",
+        "direct",
+        false
       ],
-      "name": "Tween Camera Zoom",
+      "name": "Camera Zoom",
       "time": 144807.6923
     },
     {
       "params": [
-        "-510, 40",
-        "3, quadInOut"
+        1,
+        true,
+        31.200000000000003,
+        "quad",
+        "InOut",
+        -510,
+        40
       ],
-      "name": "Tweening Camera",
+      "name": "Camera Movement",
       "time": 144807.6923
     },
     {
@@ -1397,11 +1851,12 @@
     },
     {
       "params": [
+        0,
         "thanos",
-        "dad",
-        true
+        true,
+        "LOCK"
       ],
-      "name": "Play Character Anim",
+      "name": "Play Animation",
       "time": 150416.6667
     },
     {
@@ -5339,7 +5794,7 @@
     }
   ],
   "noteTypes": [
-    "No Animation",
-    "Alt Animation"
+    "No Anim Note",
+    "Alt Anim Note"
   ]
 }

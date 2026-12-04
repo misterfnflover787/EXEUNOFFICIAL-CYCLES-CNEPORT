@@ -41,7 +41,7 @@ function onNoteCreation(e) {
 
     e.noteSprite = NOTE_SKIN;
 
-    if (e.noteType == "Alt Animation")
+    if (e.noteType == "Alt Anim Note")
         e.animSuffix = "-alt";
 }
 
@@ -144,7 +144,7 @@ function applyChartNoteType(e):Bool {
     if (e == null || e.note == null) return false;
 
     switch (e.noteType) {
-        case "No Animation":
+        case "No Anim Note":
             e.preventAnim();
 
             if (e.characters != null) {
@@ -156,7 +156,7 @@ function applyChartNoteType(e):Bool {
             }
             return true;
 
-        case "Alt Animation":
+        case "Alt Anim Note":
             e.animSuffix = "-alt";
 
         default:
@@ -204,9 +204,9 @@ function hookStrumLine(sl) {
 
     sl.onMiss.add(function(e) {
     if (e.note != null) {
-        if (e.note.noteType == "Alt Animation")
+        if (e.note.noteType == "Alt Anim Note")
             e.animSuffix = "miss-alt";
-        else if (e.note.noteType == "No Animation")
+        else if (e.note.noteType == "No Anim Note")
             e.preventAnim();
     }
 
@@ -253,7 +253,7 @@ function findHeadSustainEnd(head):Float {
 
 function queueBackPose(e) {
     if (!backPoseEnabled || e.note == null || e.characters == null ||
-        e.noteType == "No Animation") return;
+        e.noteType == "No Anim Note") return;
 
     var direction:Int = e.direction;
     if (direction < 0 || direction > 3) return;

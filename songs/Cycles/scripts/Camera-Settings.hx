@@ -26,11 +26,18 @@ function dirOffset(char, amount) {
 }
 
 function onCameraMove(e) {
-	if (middleCamera) { e.position.set(cfg.MiddleX, cfg.MiddleY); return; }
+	var offsetX:Float = cameraFocusOffset != null ? cameraFocusOffset.x : 0;
+	var offsetY:Float = cameraFocusOffset != null ? cameraFocusOffset.y : 0;
+
+	if (middleCamera) {
+		e.position.set(cfg.MiddleX + offsetX, cfg.MiddleY + offsetY);
+		return;
+	}
+
 	var o;
 	switch (e.strumLine.data.position) {
-		case "dad": o = dirOffset(dad, cfg.OffsetsDAD); e.position.set(cfg.DADx + o[0], cfg.DADy + o[1]);
-		case "girlfriend": o = dirOffset(gf, cfg.OffsetsGF); e.position.set(cfg.GFx + o[0], cfg.GFy + o[1]);
-		default: o = dirOffset(boyfriend, cfg.OffsetsBF); e.position.set(cfg.BFx + o[0], cfg.BFy + o[1]);
+		case "dad": o = dirOffset(dad, cfg.OffsetsDAD); e.position.set(cfg.DADx + o[0] + offsetX, cfg.DADy + o[1] + offsetY);
+		case "girlfriend": o = dirOffset(gf, cfg.OffsetsGF); e.position.set(cfg.GFx + o[0] + offsetX, cfg.GFy + o[1] + offsetY);
+		default: o = dirOffset(boyfriend, cfg.OffsetsBF); e.position.set(cfg.BFx + o[0] + offsetX, cfg.BFy + o[1] + offsetY);
 	}
 }
