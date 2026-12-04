@@ -132,9 +132,6 @@ function onEvent(e) {
             finishByeBye();
         }
 
-        if (dad != null)
-            dad.playAnim("mispulmones", true);
-
         return;
     }
 
