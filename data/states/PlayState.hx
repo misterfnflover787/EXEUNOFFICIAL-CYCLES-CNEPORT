@@ -45,6 +45,8 @@ function onStartCountdown(event) {
     sonicIntroCreated = true;
 
     sonicIntroTimer = new FlxTimer().start(0.05, function(_) {
+        camGame.snapToTarget();
+
         var black = new FlxSprite(0, 0).makeGraphic(FlxG.width, FlxG.height, 0xFF000000);
         var circle = new FlxSprite(FlxG.width, 0).loadGraphic(circleAsset);
         var introText = new FlxSprite(-FlxG.width, 0).loadGraphic(textAsset);
